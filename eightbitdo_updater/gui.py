@@ -243,7 +243,7 @@ class FlashWorker(QThread):
 class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle(f"8BitDo Native Linux Firmware Updater v{__version__}")
+        self.setWindowTitle(f"8BitDo Linux Firmware Updater v{__version__}")
         self.resize(840, 690)
 
         self._controllers: list[ConnectedController] = []
@@ -739,7 +739,7 @@ class MainWindow(QMainWindow):
 
 def run_gui() -> int:
     app = QApplication(sys.argv)
-    app.setApplicationName("8BitDo Firmware Updater")
+    app.setApplicationName("8BitDo Linux Firmware Updater")
     app.setStyleSheet(DARK_STYLESHEET)
     win = MainWindow()
     win.show()

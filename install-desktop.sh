@@ -12,7 +12,7 @@ ln -sf "$PROJECT_DIR/8bitdo-fw-updater" "$BIN_DIR/8bitdo-fw-updater"
 cat > "$APP_DIR/8bitdo-fw-updater.desktop" <<EOF
 [Desktop Entry]
 Type=Application
-Name=8BitDo Firmware Updater
+Name=8BitDo Linux Firmware Updater
 Comment=Native Linux firmware updater for 8BitDo controllers and receivers
 Exec=$BIN_DIR/8bitdo-fw-updater gui
 Icon=input-gaming

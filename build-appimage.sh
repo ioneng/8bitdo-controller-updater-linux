@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-APP_NAME="8BitDo_Firmware_Updater"
+APP_NAME="8BitDo_Linux_Firmware_Updater"
 VERSION="0.1.0"
 ARCH="x86_64"
 BUILD_DIR="$PROJECT_DIR/build/appimage"
@@ -116,7 +116,7 @@ cp "$APPDIR/8bitdo-fw-updater.png" "$APPDIR/.DirIcon"
 cat > "$APPDIR/8bitdo-fw-updater.desktop" <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=8BitDo Firmware Updater
+Name=8BitDo Linux Firmware Updater
 Comment=Native Linux firmware updater for 8BitDo controllers and receivers
 Exec=AppRun
 Icon=8bitdo-fw-updater

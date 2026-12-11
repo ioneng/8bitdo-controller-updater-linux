@@ -1,11 +1,11 @@
-# 8BitDo Native Linux Firmware Updater (`8bitdo-fw-updater`)
+# 8BitDo Linux Firmware Updater (`8bitdo-fw-updater`)
 
 Standalone native Linux GUI (PyQt6) and CLI firmware updater for **8BitDo** controllers and receivers (including **8BitDo Ultimate Bluetooth**, Ultimate 2.4g, Ultimate C / 2C, Pro 2, Lite 2, M30, Arcade Stick, and Receivers) — no Wine or Windows updater required.
 
 > [!WARNING]
-> **Hardware Testing Scope:** Live hardware flash testing has **only** been performed on the **8BitDo Ultimate Bluetooth Controller (`2dc8:6007` / bootloader `2dc8:3208`, firmware `V1.11`)** (the model owned by the author).
+> **Experimental Software Disclaimer:** This is an unofficial, experimental third-party tool provided **"as is" without warranty of any kind**. Flashing controller firmware always carries inherent risk; the authors and contributors are **not responsible for any flash failure, bricked devices, hardware damage, or data loss**. Use at your own risk.
 >
-> All other listed 8BitDo controllers and receivers (Ultimate BT Receiver, Ultimate 2.4g, Ultimate C / 2C, Pro 2, Lite 2, M30, Arcade Stick, Retro Receivers, etc.) are implemented from the official `UsbUpdateProcessV2` protocol and catalog metadata, and have **not** been flash-tested on physical hardware. Always run **Verify Only (Dry Run)** (`8bitdo-fw-updater update --dry-run`) first and flash untested models at your own risk.
+> **Hardware Testing Scope:** Live hardware flash testing has **only** been performed on the **8BitDo Ultimate Bluetooth Controller (`2dc8:6007` / bootloader `2dc8:3208`, firmware `V1.11`)** (the model owned by the author). All other listed 8BitDo controllers and receivers (Ultimate BT Receiver, Ultimate 2.4g, Ultimate C / 2C, Pro 2, Lite 2, M30, Arcade Stick, Retro Receivers, etc.) are implemented from the `UsbUpdateProcessV2` protocol and catalog metadata, and have **not** been flash-tested on physical hardware. Always run **Verify Only (Dry Run)** (`8bitdo-fw-updater update --dry-run`) first.
 
 ## Features
 
@@ -77,9 +77,9 @@ If your controller is connected in XInput mode (`2dc8:6007` bound to Linux `xpad
 
 ## Portable AppImage
 
-Download the latest `8BitDo_Firmware_Updater-*-x86_64.AppImage` from **GitHub Releases**, or build it locally with `uv`:
+Download the latest `8BitDo_Linux_Firmware_Updater-*-x86_64.AppImage` from **GitHub Releases**, or build it locally with `uv`:
 
 ```bash
 ./build-appimage.sh
-./dist/8BitDo_Firmware_Updater-0.1.0-x86_64.AppImage
+./dist/8BitDo_Linux_Firmware_Updater-0.1.0-x86_64.AppImage
 ```
