@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "8bitdo-fw-updater"
+version = "0.1.0"
+description = "Native Linux GUI and CLI firmware updater for 8BitDo controllers and receivers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PyQt6>=6.5"]
+
+[project.scripts]
+8bitdo-fw-updater = "eightbitdo_updater.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["eightbitdo_updater*"]
