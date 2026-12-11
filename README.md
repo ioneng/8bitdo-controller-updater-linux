@@ -2,6 +2,11 @@
 
 Standalone native Linux GUI (PyQt6) and CLI firmware updater for **8BitDo** controllers and receivers (including **8BitDo Ultimate Bluetooth**, Ultimate 2.4g, Ultimate C / 2C, Pro 2, Lite 2, M30, Arcade Stick, and Receivers) — no Wine or Windows updater required.
 
+> [!WARNING]
+> **Hardware Testing Scope:** Live hardware flash testing has **only** been performed on the **8BitDo Ultimate Bluetooth Controller (`2dc8:6007` / bootloader `2dc8:3208`, firmware `V1.11`)** (the model owned by the author).
+>
+> All other listed 8BitDo controllers and receivers (Ultimate BT Receiver, Ultimate 2.4g, Ultimate C / 2C, Pro 2, Lite 2, M30, Arcade Stick, Retro Receivers, etc.) are implemented from the official `UsbUpdateProcessV2` protocol and catalog metadata, and have **not** been flash-tested on physical hardware. Always run **Verify Only (Dry Run)** (`8bitdo-fw-updater update --dry-run`) first and flash untested models at your own risk.
+
 ## Features
 
 - **Native PyQt6 GUI & Desktop Menu Launcher** — auto-detects connected 8BitDo devices, lets you pick any firmware version (including optional Beta releases), read release notes, run a Dry Run verification, or flash a local `.dat` file.
